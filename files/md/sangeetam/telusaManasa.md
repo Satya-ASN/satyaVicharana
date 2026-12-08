@@ -37,7 +37,7 @@ Shatha  | janmala |  bandhala |  bangaru  | kshanamidhi |
 p   n   |  ~R . R . S   | R. R. S  |    ~G . G . R  |  S  n  p  m
 Telusa Manasa
 Prathi | kshanam o  | o  o  o  o | ....  naa | kallalo | niliche | ni roopam
-R S     | R S~n   |     R  S  n |  d~p d  d .  |   d .d d. |  d d d  |  n  RS~p p
+R S     | R S~n   |     R  S  n |  d~p d  d .  |   d .d d. |  d d d  |  n - RS~p p
 |
 Brathukuloo  |  o  o  o  o   |   o .... | adugaduguna | nadipe | ni | sneeham
 R S   R S~n |   R  S  n | d~p d  |    d d d d d d..    |   d  d  d  | n  | RS~p p

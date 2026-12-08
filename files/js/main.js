@@ -206,7 +206,6 @@ async function getContentById(contentId, title) {
         'O_happyBirthday': await getO_HappyBirthdayContent(),
         'O_Lingaastakam': await getO_LingaastakamContent(),
         'O_harivarasanam': await getO_HariVasarasanamContent(),
-        'O_ramaChandraya': await getO_RamaChandrayaContent(),
         'O_janaGanaMana': await getO_JanaGanaManaContent(),
 
         'MS_maatemantramu': await getMS_maatemantramuContent(),
@@ -1162,10 +1161,6 @@ async function getO_HappyBirthdayContent() {
 
 async function getO_LingaastakamContent() {
     return loadContent_md_html('md/sangeetam/O_Lingaastakam.md');
-}
-
-async function getO_RamaChandrayaContent() {
-    return loadContent_md_html('md/sangeetam/O_Ramachanraya.md');
 }
 
 async function getO_HariVasarasanamContent() {

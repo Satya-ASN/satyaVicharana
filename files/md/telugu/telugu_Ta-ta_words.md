@@ -1,10 +1,10 @@
 <h2>
 Pronunciation practice
 
-* ట ఠ డ ఢ ణ - (retroflex) - Tongue DOEN'T touche teeth while saying
+ట ఠ డ ఢ ణ - (retroflex) - Tongue DOEN'T touche teeth while saying
 
 <br>
-* త థ ద ధ న - (dental) - Tongue touches teeth while saying
+త థ ద ధ న - (dental) - Tongue touches teeth while saying
 
 <br>
 <br>
