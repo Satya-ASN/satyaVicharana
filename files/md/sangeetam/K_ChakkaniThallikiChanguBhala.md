@@ -20,7 +20,7 @@
 |----|----|----|----|
 |----|----|----|----|
 Pallavi
-s, s r | m,m m | p d p n S
+s, s r | m, m m | p d p n S
 Chakkani | thalliki | chAngubhala
 S n | p n S R | S n p m | p dp m r, , s
 thana | chakkera | mOviki | chAngubhala

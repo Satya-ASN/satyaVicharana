@@ -1,19 +1,31 @@
-Annamacharya kirthana
-Ragam: Madhyamavathi
-Talam: Adi
+<h2>Ksheerabdi Kanyakaku
+<h4>
+<table>
+  <tr>
+    <td>swarajati</td>
+    <td>Composer: శ్రీ Annamacharya </td>
+  </tr>
+  <tr>
+    <td>Ragam: Madhyamavathi </td>
+    <td>Talam: Adi </td>
+  </tr>
+  <tr>
+    <td>Aro: s r2 m1 p n2 S </td>
+    <td>Ava: S n2 p m1 r2 s </td>
+  </tr>
+  </tr>
+</table>
+</h4>
 
-s r2 m1 p n2 S
-S n2 p m1 r2 s
-Shadjamam, Chatusruthi Ri, Sudha Ma, Panchamam, Kaisiki Ni
-
-
+| | | | | |
+|----|----|----|----|----|
 rmpmrr     | s,sss     | n,sr  | mrs | s,sss
 Ksheerabdi | Kanyakaku | Shree |  Maha| lakshmikini…
 n,srmr,  |  mp,  ppp     | pnn,  | Snp, | mrmrm
 Neerajaa | laya- munaku  | Nee | raa | janam…
 rmpmr  | s,nsns,  | rmpm | r,rs,
 Nee | raajanam…  | Nee | raajanam…
-
+|
 rm | mmm,    | r,mmm         |  r,mp |  pnpm  | r,sn,s
 Jala | jaakshi |  Momunaku…  | Jakkava | Kucham | bulaku
 rr, | mr,m   |    m,pm,p   | pnn, |  Snp,
