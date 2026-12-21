@@ -6,11 +6,12 @@ rAma chan | drAya | janaka | rAjajA ma | nOharAya
 m , m m , | m , p | m m g | m , p d , n | d , p m , g
 mAmakA | bhEshta | dAya | mahita | mangalam ||
 m , p m , | g~r , r | g , s | r r s | r , p m ,
+|
 kOsalE | sAya | manda | hasa dAsa | pOshanaya
 m , m m , | m , p | m m g | m , p d , n | d , p m , g
 vAsavA | di vinuta | sat | warAya | mangalam ||
 m , p m , | g~r , r | g , s | r r s | r , p m ,
-
+|
 charu megharUpAya chandanadi charchitaya
 m , m m , | m , p | m m g | m , p d , n | d , p m , g
 haraka sobhitaya bhoori mangalam ||
